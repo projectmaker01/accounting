@@ -1,0 +1,60 @@
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: #e9ecef !important;
+    opacity: 1;
+
+}
+
+body {
+    font-family: "Noto Sans Bengali", sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.card-header {
+    font-size: 18px;
+}
+
+table th,
+table td {
+    vertical-align: middle;
+}
+
+.form-control {
+    min-height: 42px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+}
+
+@media (max-width:768px) {
+
+    .card-header {
+        font-size: 16px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .form-control {
+        font-size: 14px;
+    }
+
+}
+
+.quotation-scroll {
+    max-height: 180px;
+    overflow: auto;
+}
